@@ -96,6 +96,8 @@ function App() {
         <span>Duration: {selectedCourse.duration}</span>
       </div>
 
+      
+
       <button className="course-btn">
         Start Learning
       </button>
